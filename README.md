@@ -24,10 +24,10 @@ Seventeen classical ML projects from Section 12 of my Python roadmap. Each folde
 
 ## Interactive demos
 
-- [Histogram Studio](17-histogram-gbdt/demo/) walks through the dataset, histogram splits, tree growth, and recorded C++ timings.
+- [Histogram Studio](https://souma888.github.io/ML_Projects_/) walks through the dataset, histogram splits, tree growth, and recorded C++ timings.
 - [Predictive maintenance replay](16-predictive-maintenance/demo/) shows alerts over individual engine runs.
 
-Download or clone the repository and open either demo's index.html in a browser.
+To run the demos locally, download or clone the repository and open the corresponding index.html in a browser.
 
 ## Run a notebook
 

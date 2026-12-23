@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore split gain, grow a regression tree, and compare recorded C++ histogram GBDT benchmarks.">
+  <title>Histogram Studio · Experiment 17</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="benchmarks.js"></script>
+  <script defer src="studio.js"></script>
+</head>
+<body>
+  <header class="mast"><div class="wrap mast-inner">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Histogram Studio</a>
+    <a class="source" href="https://github.com/souma888/ML_Projects_/blob/main/17-histogram-gbdt/optimization_results.md">Experiment notes ↗</a>
+  </div></header>
+  <main class="wrap">
+    <section class="intro">
+      <div>
+        <p class="eyebrow">Experiment 17 / C++</p>
+        <h1>Histogram gradient boosting</h1>
+        <p class="lede">Start with 96 rows. Change the bins, grow a tree, then see how histogram subtraction cuts the work of training it.</p>
+      </div>
+      <a class="hero-stat" href="#speed">
+        <span class="stat-caption">SGEMM fit time <span aria-hidden="true">↗</span></span>
+        <span class="stat-row"><span>Rebuild, 1 thread</span><strong>2.34 s</strong></span>
+        <span class="stat-row"><span>Subtract, 4 threads</span><strong>0.72 s</strong></span>
+      </a>
+    </section>
+    <nav class="views" aria-label="Experiment views">
+      <a href="#dataset">Dataset</a><a href="#lab">Histogram Lab</a><a href="#tree">Tree Builder</a><a href="#algorithm">Inside the Algorithm</a><a href="#speed">Speed Explorer</a>
+    </nav>
+    <section id="workspace" aria-labelledby="view-title"></section>
+    <footer><span>Histogram Studio / Experiment 17</span><span>The demos use generated data. Speed Explorer uses recorded C++ runs.</span></footer>
+  </main>
+</body>
+</html>
